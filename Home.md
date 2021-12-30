@@ -13,5 +13,6 @@ WELCOME TO EE PROJECT
 |3|ROHITH N K|KUD Road ,Dharwad|Cricket|
 |4|MUTHU RAJ R|Hoskote ,Bengaluru|Badminton|
 
-Images of Team Members
+Info About Team Members
+Aniruddh is a native of Hubli 
 
